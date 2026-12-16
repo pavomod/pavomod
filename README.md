@@ -4,11 +4,9 @@ My name is Gioele Modica ![](https://user-images.githubusercontent.com/18350557/
 Computer Science
 ------------------
 
-I have a degree in computer science and actually I am a master's degree student in artificial intelligence at the University of Pisa with a solid theoretical and practical skills.
+I have a degree in computer science and a master degree in artificial intelligence at the University of Pisa.
 I am very motivated to continue to develop my ability and to grow professionally.
-I am currently a full-stack developer.
 
-* 🌍  I'm Sicilian but currently I'm based in Pisa
 * 💻​ I'm a Backend developer
 * 🧠  I'm constantly learning
 * 🤝  I'm open to collaborating on software of any scale, from web applications to larger projects. I am open to any kind of collaboration, so feel free to reach out!
