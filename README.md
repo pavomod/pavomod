@@ -9,7 +9,7 @@ I am very motivated to continue to develop my ability and to grow professionally
 I am currently a full-stack developer.
 
 * 🌍  I'm Sicilian but currently I'm based in Pisa
-* 💻​ I'm a Full-stack developer
+* 💻​ I'm a Back-end developer
 * 🧠  I'm constantly learning
 * 🤝  I'm open to collaborating on software of any scale, from web applications to larger projects. I am open to any kind of collaboration, so feel free to reach out!
 * ✉️  You can contact me at [gioelemodica@outlook.it](mailto:gioelemodica@outlook.it)
